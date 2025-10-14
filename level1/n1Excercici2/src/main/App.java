@@ -1,6 +1,8 @@
-package n1excercici2;
+package main;
 
-public class N1excercici2 {
+import model.Car;
+
+public class App {
 
 	public static void main(String[] args) {
 
@@ -16,18 +18,14 @@ public class N1excercici2 {
         System.out.println();
 		System.out.println(car1.toString());
 
-        // This method belongs to the object
         car1.accelerate();
 
-        // This method is static, it belongs to the class
         Car.brake();
 
-        // This setter is static, it is a setter of the class, not of the object.
         Car.setModel("DoraeSpeed");
 		System.out.println();
 
-        // We check that the model changes in all objects.
-        System.out.println(car1.toString());  //exemple change SuperNova 2000 for DoraSpeed.
+        System.out.println(car1.toString());
 		System.out.println(car2.toString());
 
 	}

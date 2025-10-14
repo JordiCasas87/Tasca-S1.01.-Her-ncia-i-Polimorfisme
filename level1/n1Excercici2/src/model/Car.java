@@ -1,4 +1,4 @@
-package n1excercici2;
+package model;
 
 public class Car {
 
@@ -28,11 +28,10 @@ public class Car {
     }
 
 
-    // brake and accelerate
+
     public static void brake() {
         System.out.println("The vehicle is braking.");
     }
-
     public void accelerate() {
         System.out.println("The vehicle is accelerating.");
     }
