@@ -1,9 +1,8 @@
-package n1excercici1nivel2Main;
+package main;
 
 import model.Smartphone;
-import model.Telephone;
 
-public class N1excercici1nivel2 {
+public class App {
 
 	public static void main(String[] args) {
 	
